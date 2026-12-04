@@ -6,21 +6,19 @@
 
 Software engineer with 6+ years of experience building scalable, secure backend services and enterprise systems — REST APIs, microservices, and event-driven architectures.
 
-![Java](https://img.shields.io/badge/Java-59B--blue)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F-green)
-![Microservices](https://img.shields.io/badge/Microservices-4285F4-blue)
-![Kafka](https://img.shields.io/badge/Kafka-231F20-red)
-![React](https://img.shields.io/badge/React-61DAFB-blue)
-![Angular](https://img.shields.io/badge/Angular-DD0031-red)
-![Docker](https://img.shields.io/badge/Docker-2496ED-blue)
-
-[Portfolio](https://ahsumon85.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/habibsumon/) · [Email](mailto:habibsumoncse@gmail.com) · [GitHub](https://github.com/ahsumon85)
+![Java](https://img.shields.io/badge/Java-ED8B00)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F)
+![Microservices](https://img.shields.io/badge/Microservices-4285F4)
+![Kafka](https://img.shields.io/badge/Kafka-231F20)
+![React](https://img.shields.io/badge/React-61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031)
+![Docker](https://img.shields.io/badge/Docker-2496ED)
 
 ---
 
 ## Highlights
 
-- Increased Recyclium QR-code batch capacity 5× (1,000 → 5,000 codes) with no downtime — from the SELISE CV
+- Increased Recyclium QR-code batch capacity 5× (1,000 → 5,000 codes) with no downtime
 - Reduced high-volume QR API response time from 5s to 2s (~60%)
 - Led technical execution for 6–8 member engineering teams on feature delivery and production support
 - Built LMS backend serving 10K+ active users with ~1K concurrent users
@@ -61,14 +59,6 @@ Public learning / demo / portfolio repositories — not the production systems f
 ## Current focus
 
 System design and scalable backend services — microservice architecture, Spring observability, secure OAuth2 patterns — and practical AI-assisted engineering (spec-driven development, agentic tools, RAG).
-
----
-
-## GitHub stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahsumon85&show_icons=true&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ahsumon85&layout=compact&hide_border=true)
 
 ---
 
