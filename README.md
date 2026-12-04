@@ -3,7 +3,7 @@
 **Backend / Full-Stack Software Engineer** · Java · Spring Boot · Microservices  
 Dhaka, Bangladesh · Open to **fully remote** roles
 
-I design and ship production backends with **Java**, **Spring Boot**, and **microservice** architectures — REST APIs, OAuth2/JWT security, and event-driven flows with **Kafka**. I also work across the stack with **Angular** and **TypeScript** when a feature needs a UI.
+I design and ship production backends with **Java**, **Spring Boot**, and **microservice** architectures — REST APIs, OAuth2/JWT security, and event-driven flows with **Kafka**. I also work across the stack with **Angular**, **React**, and **TypeScript** when a feature needs a UI.
 
 - Built the backend for a Learning Management System that had **10K+ users** before go-live and was designed for **1K concurrent** users
 - Delivered a **Spring Cloud Zuul** gateway that transferred data from a central server to multiple zone servers at **98%** accuracy
@@ -15,26 +15,30 @@ I design and ship production backends with **Java**, **Spring Boot**, and **micr
 
 ## Tech I use
 
-**Languages:** Java, TypeScript, JavaScript  
-**Backend:** Spring Boot, Spring Security (OAuth2), Spring Data JPA / Hibernate, REST APIs, Apache Kafka, microservices  
-**Frontend:** Angular, Angular Material, HTML, CSS, Bootstrap  
-**Data:** PostgreSQL, MySQL, Oracle  
+**Languages:** Java, TypeScript, JavaScript, Python  
+**Backend:** Spring Boot, Spring Security (OAuth2), Spring Data JPA / Hibernate, REST APIs, Apache Kafka, microservices, FastAPI  
+**Frontend:** Angular, React, Angular Material, HTML, CSS, Bootstrap  
+**Data & messaging:** PostgreSQL, MySQL, Oracle, Redis, RabbitMQ  
 **Delivery:** Docker, Docker Compose, GitHub Actions, Nginx, Tomcat
 
 ---
 
 ## Featured projects
 
-These are public learning / demo repositories — not the production systems from my day job.
+These are public learning / demo / portfolio repositories — not the production systems from my day job.
 
-| Repo | What it shows |
-|------|----------------|
-| [spring-boot-microservice](https://github.com/ahsumon85/spring-boot-microservice) | Five-service architecture in one repo: Eureka, Zuul gateway (Ribbon + Hystrix), OAuth2 auth server, two JPA resource services with Swagger, PostgreSQL, Docker Compose, and a Postman collection |
-| [secure-spring-boot-microservice](https://github.com/ahsumon85/secure-spring-boot-microservice) | Spring Cloud OAuth2 authorization server plus secured item/sales resource services, Eureka, and Zuul |
-| [dockerized-spring-boot-microservice](https://github.com/ahsumon85/dockerized-spring-boot-microservice) | Same microservice set packaged with Dockerfiles and Docker Compose |
-| [spring-boot-with-apache-kafka](https://github.com/ahsumon85/spring-boot-with-apache-kafka) | Spring Boot producer/consumer demo (`@KafkaListener`) with REST endpoints to publish and inspect messages |
-| [spring-boot-rest-oauth2-jpa-mysql](https://github.com/ahsumon85/spring-boot-rest-oauth2-jpa-mysql) | REST API secured with Spring Cloud OAuth2 (authorization + resource server, JDBC token store, JPA, MySQL) |
-| [spring-boot-with-keycloak](https://github.com/ahsumon85/spring-boot-with-keycloak) | Spring Boot 2 app secured with Keycloak |
+| Repo                                                                                            | What it shows                                                                                                                                                      |
+| ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [spring-lens](https://github.com/ahsumon85/spring-lens)                                         | Observability and diagnostics for Spring Boot with zero code changes — bean explorer and dependency graph, HTTP request viewer, SQL tracking, and startup timeline |
+| [agentic-ai-assistant](https://github.com/ahsumon85/agentic-ai-assistant)                       | Spec-driven chat assistant — FastAPI with a LangGraph loop, tools (calculator, weather, todo), Redis conversation state, and Chroma RAG over uploaded notes        |
+| [ai-assistant (JobFlow)](https://github.com/ahsumon85/ai-assistant)                             | AI-powered job-application workflow — React dashboard with FastAPI/JWT and PostgreSQL, Redis/ARQ workers, and Greenhouse/Lever/Gmail integrations                  |
+| [secure-spring-boot-microservice](https://github.com/ahsumon85/secure-spring-boot-microservice) | Spring Cloud OAuth2 authorization server plus secured item/sales resource services, Eureka, and Zuul gateway                                                       |
+
+---
+
+## Current focus
+
+System design and scalable backend services — microservice architecture, Spring observability, and secure OAuth2 patterns — and practical AI-assisted engineering workflows (spec-driven development, agentic tools, and RAG).
 
 ---
 
