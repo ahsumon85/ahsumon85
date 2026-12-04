@@ -1,10 +1,10 @@
 # Hi, I'm Ahasan Habib
 
-### Backend / Full-Stack Software Engineer · Java · Spring Boot · Microservices
+### Software Engineer · Java · Spring Boot · Microservices
 
 **Dhaka, Bangladesh** · **Open to fully remote roles**
 
-I build production backends with **Java**, **Spring Boot**, and **microservice** architectures — REST APIs, OAuth2/JWT security, and event-driven flows with **Kafka**. I also work across the stack with **Angular**, **React**, and **TypeScript** when a feature needs a UI.
+Software engineer with 6+ years of experience building scalable, secure backend services and enterprise systems — REST APIs, microservices, and event-driven architectures.
 
 ![Java](https://img.shields.io/badge/Java-59B--blue)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F-green)
@@ -20,43 +20,47 @@ I build production backends with **Java**, **Spring Boot**, and **microservice**
 
 ## Highlights
 
-- Built the backend for a Learning Management System that had **10K+ users** before go-live and was designed for **1K concurrent** users
-- Delivered a **Spring Cloud Zuul** gateway that transferred data from a central server to multiple zone servers at **98%** accuracy
-- Implemented a **Spring Security OAuth2** authorization service, Dockerized microservices, and HL7 / DCM4CHEE PACS integrations in healthcare
+- Increased Recyclium QR-code batch capacity 5× (1,000 → 5,000 codes) with no downtime — from the SELISE CV
+- Reduced high-volume QR API response time from 5s to 2s (~60%)
+- Led technical execution for 6–8 member engineering teams on feature delivery and production support
+- Built LMS backend serving 10K+ active users with ~1K concurrent users
+- Delivered Zuul gateway with 98% data-transfer accuracy and OAuth2 microservices + HL7/PACS healthcare integrations
 
 ---
 
 ## Tech I use
 
-**Languages:** Java, TypeScript, JavaScript, Python  
-**Backend:** Spring Boot, Spring Security (OAuth2), Spring Data JPA / Hibernate, REST APIs, Apache Kafka, microservices, FastAPI  
+**Languages:** Java, TypeScript, JavaScript, C/C++, SQL  
+**Backend:** Spring Boot, Spring Security (OAuth2/JWT), Spring Data JPA / Hibernate, REST APIs, Apache Kafka, RabbitMQ, microservices, FastAPI, Node.js  
 **Frontend:** Angular, React, Angular Material, HTML, CSS, Bootstrap  
-**Data & messaging:** PostgreSQL, MySQL, Oracle, Redis, RabbitMQ  
-**Delivery:** Docker, Docker Compose, GitHub Actions, Nginx, Tomcat
+**Data & messaging:** PostgreSQL, MySQL, Oracle, MongoDB, Redis  
+**Search & observability:** Elasticsearch, Kibana, ELK, Hystrix, Swagger/OpenAPI  
+**Delivery:** Docker, Docker Compose, GitHub Actions, CI/CD, Nginx, Tomcat
 
 ---
 
 ## Featured projects
 
-These are public learning / demo / portfolio repositories — not the production systems from my day job.
+Public learning / demo / portfolio repositories — not the production systems from my day job.
 
-- **spring-lens** — Observability and diagnostics for Spring Boot with zero code changes — bean explorer and dependency graph, HTTP request viewer, SQL tracking, and startup timeline  
+- **spring-lens** — Observability and diagnostics for Spring Boot with zero code changes (bean explorer, HTTP/SQL tracking, startup timeline)
   [View repo](https://github.com/ahsumon85/spring-lens)
-
-- **agentic-ai-assistant** — Spec-driven chat assistant — FastAPI with a LangGraph loop, tools (calculator, weather, todo), Redis conversation state, and Chroma RAG over uploaded notes  
+- **agentic-ai-assistant** — Spec-driven chat assistant — FastAPI + LangGraph loop, tools, Redis state, Chroma RAG
   [View repo](https://github.com/ahsumon85/agentic-ai-assistant)
-
-- **ai-assistant (JobFlow)** — AI-powered job-application workflow — React dashboard with FastAPI/JWT and PostgreSQL, Redis/ARQ workers, and Greenhouse/Lever/Gmail integrations  
+- **ai-assistant (JobFlow)** — AI-powered job-application workflow — React + FastAPI/JWT + PostgreSQL, Redis/ARQ workers
   [View repo](https://github.com/ahsumon85/ai-assistant)
-
-- **secure-spring-boot-microservice** — Spring Cloud OAuth2 authorization server plus secured item/sales resource services, Eureka, and Zuul gateway  
+- **secure-spring-boot-microservice** — Spring Cloud OAuth2 auth server + secured resource services, Eureka, Zuul gateway
   [View repo](https://github.com/ahsumon85/secure-spring-boot-microservice)
+- **spring-boot-with-apache-kafka** — Spring Boot producer/consumer demo with REST endpoints
+  [View repo](https://github.com/ahsumon85/spring-boot-with-apache-kafka)
+- **microblogging-assessment** — Full-stack microblogging — Spring Boot + OAuth2 + React + MySQL
+  [View repo](https://github.com/ahsumon85/microblogging-assessment)
 
 ---
 
 ## Current focus
 
-System design and scalable backend services — microservice architecture, Spring observability, and secure OAuth2 patterns — and practical AI-assisted engineering workflows (spec-driven development, agentic tools, and RAG).
+System design and scalable backend services — microservice architecture, Spring observability, secure OAuth2 patterns — and practical AI-assisted engineering (spec-driven development, agentic tools, RAG).
 
 ---
 
@@ -71,13 +75,13 @@ System design and scalable backend services — microservice architecture, Sprin
 ## Experience
 
 **Software Engineer — SELISE Digital Platforms** (Dec 2022 – present)  
-Full-stack work on a fusion team with engineers, designers, and product managers: features, bug fixes, and technology choices based on client needs.
+Java, Spring Boot, microservices, Kafka/RabbitMQ, Spring Security, PostgreSQL, Docker, GitHub Actions, Elasticsearch/Kibana. Led a 6–8 member team, built Recyclium QR batch (5× capacity, 60% faster API), and customized ThingsBoard for enterprise IoT needs.
 
 **Software Engineer — eGeneration Ltd** (Jan 2021 – Nov 2022)  
-Spring Boot, Hibernate, PostgreSQL, and Angular. Gateway service with Spring Zuul (98% data-transfer accuracy). LMS backend (10K+ users before go-live). Supported QA and production deployments with DevOps.
+Java, Spring Boot, Hibernate, Zuul, PostgreSQL, Angular, Docker. Built LMS backend (10K+ users, ~1K concurrent), centralized gateway (98% accuracy), stakeholder/sprint coordination and DevOps production support.
 
 **Jr. Software Engineer — ATI Limited** (Sep 2019 – Dec 2020)  
-R&D on microservice architecture. Authorization service and resource services with Spring Security OAuth2, deployed with Docker Compose. Configured DCM4CHEE PACS for DICOM archives and an HL7 pipeline from HIMS to radiology.
+Java, Spring Boot, OAuth2, microservices, Docker Compose, Tomcat, HL7, DCM4CHEE PACS. Built OAuth2 auth service, secured resource APIs, ~90% PACS transfer accuracy, ~99% client satisfaction on HL7 pipeline.
 
 ---
 
@@ -85,6 +89,9 @@ R&D on microservice architecture. Authorization service and resource services wi
 
 **B.Sc. in Computer Science and Engineering**  
 Dhaka International University · Sep 2015 – Aug 2019
+
+**Diploma in Computer Technology**  
+Institute of Computer Science & Technology (ICST), Feni · 2015
 
 ---
 
